@@ -259,6 +259,7 @@ teams:
       - jgkawell
       - jgreeer
       - petrMc
+      - yxun
       - zirain
     repos:
       .default: write
@@ -287,6 +288,12 @@ teams:
         members:
           - jgkawell
           - jgreeer
+          - zirain
+      Release Managers - 1.33:
+        description: Release managers for Istio 1.33
+        members:
+          - jgkawell
+          - yxun
           - zirain
   Repo Admins:
     description: Folks with admin permission on all repos.
