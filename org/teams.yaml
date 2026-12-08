@@ -293,8 +293,8 @@ teams:
         description: Release managers for Istio 1.33
         members:
           - jgkawell
-          - zirain
           - yxun
+          - zirain
   Repo Admins:
     description: Folks with admin permission on all repos.
     members:
