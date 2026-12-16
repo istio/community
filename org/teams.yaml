@@ -138,6 +138,7 @@ teams:
         description: Maintainers for the Networking working group
         members:
           - costinm
+          - dhawton
           - ericdbishop
           - hanxiaop
           - howardjohn
@@ -213,6 +214,7 @@ teams:
         description: Maintainers for the Security working group
         members:
           - costinm
+          - dhawton
           - howardjohn
           - hzxuzhonghu
           - irisdingbj
