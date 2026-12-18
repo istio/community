@@ -19,7 +19,7 @@ See [CHARTER.md](CHARTER.md).
 <img width="30px" src="https://avatars.githubusercontent.com/u/64559656?v=4"> | Mike Krinkin | Microsoft | [krinkinmu](https://github.com/krinkinmu) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/3120462?v=4"> | Jack Ma | Microsoft | [jack4it](https://github.com/jack4it) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/1531662?v=4"> | Keith Mattix | Solo.io | [keithmattix](https://github.com/keithmattix) | Contribution seat
-<img width="30px" src="https://avatars.githubusercontent.com/u/1318699?v=4"> | Ian Rudie | Solo.io | [louiscryan](https://github.com/ilrudie) | Contribution seat
+<img width="30px" src="https://avatars.githubusercontent.com/u/1318699?v=4"> | Ian Rudie | Solo.io | [ilrudie](https://github.com/ilrudie) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/6244502?v=4"> | Tyler Schade | GEICO Tech | [tjons](https://github.com/tjons) | Community seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/64559656?v=4"> | Niranjan Shankar | Microsoft | [nshankar13](https://github.com/nshankar13) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/1588319?v=4"> | Lin Sun | Solo.io | [linsun](https://github.com/linsun) | Contribution seat
