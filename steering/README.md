@@ -16,15 +16,14 @@ See [CHARTER.md](CHARTER.md).
 <img width="30px" src="https://avatars.githubusercontent.com/u/841178?v=4"> | Rob Cernich | Red Hat | [rcernich](https://github.com/rcernich) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/7901446?v=4"> | Faseela K | Ericsson Software Technology | [kfaseela](https://github.com/kfaseela) | Community seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/623453?v=4"> | John Howard | Solo.io | [howardjohn](https://github.com/howardjohn) | Contribution seat
-<img width="30px" src="https://avatars.githubusercontent.com/u/34120520?v=4"> | Steven Jin Xuan | Microsoft | [Stevenjin8](https://github.com/Stevenjin8) | Contribution seat
+<img width="30px" src="https://avatars.githubusercontent.com/u/64559656?v=4"> | Mike Krinkin | Microsoft | [krinkinmu](https://github.com/krinkinmu) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/3120462?v=4"> | Jack Ma | Microsoft | [jack4it](https://github.com/jack4it) | Contribution seat
-<img width="30px" src="https://avatars.githubusercontent.com/u/64559656?v=4"> | Jackie Maertens | Microsoft | [jaellio](https://github.com/jaellio) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/1531662?v=4"> | Keith Mattix | Solo.io | [keithmattix](https://github.com/keithmattix) | Contribution seat
-<img width="30px" src="https://pbs.twimg.com/profile_images/838075233445695489/o2eAYJAV_400x400.jpg"> | Louis Ryan | Solo.io | [louiscryan](https://github.com/louiscryan) | Contribution seat
+<img width="30px" src="https://avatars.githubusercontent.com/u/1318699?v=4"> | Ian Rudie | Solo.io | [louiscryan](https://github.com/ilrudie) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/6244502?v=4"> | Tyler Schade | GEICO Tech | [tjons](https://github.com/tjons) | Community seat
+<img width="30px" src="https://avatars.githubusercontent.com/u/64559656?v=4"> | Niranjan Shankar | Microsoft | [nshankar13](https://github.com/nshankar13) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/1588319?v=4"> | Lin Sun | Solo.io | [linsun](https://github.com/linsun) | Contribution seat
 <img width="30px" src="https://avatars.githubusercontent.com/u/13374016?v=4"> | Zhonghu Xu | Alibaba | [hzxuzhonghu](https://github.com/hzxuzhonghu) | Community seat
-
 
 ## Contribution Seats
 
@@ -41,6 +40,5 @@ Given the nature of the discussions in Steering, meetings are not currently open
 
 ## Contact
 
-If you'd like to reach out to the committee please drop a note to
-[istio-steering@groups.google.com](mailto:istio-steering@groups.google.com) or contact any
-of the individuals listed above on the [Istio Slack](https://slack.istio.io/).
+If you'd like to reach out to the committee please visit the #toc-steering-questions channel on the [Istio Slack](https://slack.istio.io/)
+or drop a note to [istio-steering@groups.google.com](mailto:istio-steering@groups.google.com).
