@@ -10,6 +10,7 @@ This document describes the set of roles individuals may have within the Istio c
 * [Triager](#triager)
 * [Lead](#lead)
 * [Administrator](#administrator)
+* [Activity and access reviews](#activity-and-access-reviews)
 
 Transient roles
 
@@ -43,7 +44,7 @@ privileges.
       <td><a href="#member">Member</a></td>
       <td>Regular active contributor in the community</td>
       <td>
-          <p>Has pushed at least one PR to an Istio repository</p>
+          <p>Demonstrates meaningful contributions, genuine human engagement, and sponsorship by a member</p>
       </td>
       <td>
           <p>Member of the GitHub Istio organization</p>
@@ -139,23 +140,43 @@ the area before being accepted into the source base.
 
 ### Requirements
 
-* Has pushed at least one PR to the Istio repositories within the last 6 months.
+* Demonstrates meaningful contributions to Istio within the last 6 months, with an understanding of the work
+and engagement with reviewers or other community members. Contributions may include code, documentation,
+reviews, issue triage, or working group participation; PR volume alone does not establish eligibility.
 
 * Member of #contributors on the [Istio Slack](https://slack.istio.io)
 
 * Actively contributing to 1 or more areas.
 
+* [Sponsored](#sponsor) by at least 1 member who has directly interacted with the contributor and can vouch for
+their understanding, engagement, and readiness for membership.
+
+AI-assisted contributions are welcome when they follow the [contribution guidelines](CONTRIBUTING.md#use-of-generative-ai).
+Submitting entirely AI-generated PRs does not, by itself, qualify for membership. Contributors must demonstrate
+their own understanding, write their own descriptions and responses, and participate directly in discussions with reviewers.
+Sponsors must assess this human engagement rather than treating a contribution count as sufficient evidence of trust.
+This verification is especially important because membership allows pre-submit tests to run automatically on a member's PRs.
+
 Members are expected to be active participants in the project on an on-going basis. If an individual doesn't contribute to the project for
-a 180 day period, than that individual may lose membership. On-going contributions include:
+a 180 day period, that individual may lose membership following an [activity and access review](#activity-and-access-reviews).
+Maintainer inactivity is assessed using the one-year threshold in the [maintainer requirements](#maintainer).
+On-going contributions include:
 
 - Successfully merging pull requests
+- Reviewing contributions and following up on feedback
 - Triaging issues or pull requests
-- Commenting on issues or pull requests
+- Participating constructively in issue, pull request, design, or working group discussions
 - Closing issues or pull requests
+- Contributing documentation, release work, or community support
+
+Activity is assessed by its substance and impact, not by event counts. Automated submissions or comments without meaningful
+human involvement do not demonstrate continued engagement.
 
 ### Becoming a member
 
-If you are interested in becoming a member and meet the requirements above, you can join the organization by adding yourself to the members list under [`org/members.yaml`](org/members.yaml). Once that has been done, submit a Pull Request with the change and fill out the pull request template with all information requested.
+If you are interested in becoming a member and meet the requirements above, request membership by adding yourself to the members list under
+[`org/members.yaml`](org/members.yaml). Submit a Pull Request with the change, fill out the pull request template, and include examples
+of your contributions and human engagement. Ask your sponsor to confirm their support on the PR before it is approved.
 
 ### Responsibilities and privileges
 
@@ -222,7 +243,16 @@ The following apply to the part of the codebase for which one would be a maintai
 
 * Member for at least 3 months
 
-* Contributed at least 30 substantial PRs to the codebase
+* Demonstrates a sustained record of meaningful contributions and ownership in the relevant area.
+There is no minimum PR count; quality, impact, and follow through matter more than volume.
+
+* Demonstrates technical judgment, including the ability to explain design trade-offs and assess compatibility,
+testing, performance, and interactions with other parts of Istio.
+
+* Performs thorough, holistic code reviews and helps contributors address feedback.
+
+* Participates consistently in the relevant working group through technical discussions, issue triage, design reviews,
+or other work that helps maintain the area.
 
 * Must remain an active participant in the community by contributing
 code, performing reviews, triaging issues, etc.
@@ -231,15 +261,23 @@ code, performing reviews, triaging issues, etc.
 
 * Sponsored by a working group lead with no objections from other leads
 
+The sponsoring lead should provide examples of these qualities when proposing a maintainer. AI-assisted work is evaluated
+by the same standards: tools may support contributions, but cannot replace the candidate's judgment, accountability,
+or direct participation in the community.
+
 If a maintainer becomes inactive in the project for over a year, the individual will be asked to transition to an
-emeritus maintainer. Emeritus maintainers lose their ability to approve code contributions, but retain their voting rights
-for up to one year. After one year, emeritus maintainers revert back to being normal members with no voting rights.
+emeritus maintainer through the [activity and access review](#activity-and-access-reviews) process.
+Emeritus maintainers lose their ability to approve code contributions, but retain their voting rights
+for up to one year. After one year, emeritus maintainers revert back to being normal members with no voting rights,
+provided they continue to meet the membership requirements.
 
 Maintainers contribute to the parts of the project they are responsible for by:
 
 - Successfully merging pull requests
+- Reviewing code and designs, including following up on feedback
 - Triaging issues or pull requests
 - Closing issues or pull requests
+- Participating in working group discussions, mentoring contributors, or supporting releases
 
 ### Responsibilities and privileges
 
@@ -378,3 +416,31 @@ A sponsor is a member that wishes to vouch for another user to support a user be
 * Sponsors must have close interactions with the user - e.g. code/design/proposal review, coordinating on issues, etc.
 
 * Sponsors are responsible for assessing whether a new potential user behaves in accordance to our <a href="./CONTRIBUTING.md">contribution guidelines</a>.
+
+## Activity and access reviews
+
+Organization administrators and working group leads should review member and maintainer activity every 6 months.
+The review uses the existing inactivity thresholds: 180 days for members and over one year for maintainers.
+Its purpose is to keep access aligned with current responsibilities and reduce the risk from dormant accounts,
+not to impose contribution quotas or penalize responsible AI use.
+
+* Activity reports or automated checks may identify accounts for review, but must not remove access automatically.
+Reviewers must consider substantive work across Istio repositories and working groups, including reviews, documentation,
+mentoring, release work, and participation that may not be visible in GitHub activity.
+
+* Before proposing removal of membership or a transition to emeritus maintainer, contact the individual and their relevant
+working group leads or sponsor. Give the individual at least 30 days to respond, describe ongoing contributions,
+or explain a planned absence. Do not change access for inactivity until that response period has ended and a human review
+is complete. A lack of public GitHub activity alone is not sufficient to conclude that someone is inactive.
+
+* Administrators and relevant working group leads should review responses and record the outcome and rationale in the PR
+that updates access, or in the review record if access is retained. Document any agreed exception and when it will be reviewed
+again, without publishing private details about an absence.
+
+* For confirmed inactive members, administrators should remove organization membership and associated access.
+For confirmed inactive maintainers, working group leads and administrators should coordinate the transition to emeritus,
+including removal of approval access if applies and applicable team configuration and an update to
+[`org/emeritus.yaml`](org/emeritus.yaml). Preserve emeritus voting rights as described in the maintainer requirements.
+
+* Former members and emeritus maintainers are welcome to return through the normal membership or maintainer process,
+with sponsorship and evidence of renewed engagement.
