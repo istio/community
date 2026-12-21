@@ -11,6 +11,7 @@ same process and are given the same level of review.
 - [Code of conduct](#code-of-conduct)
 - [Team values](#team-values)
 - [Contributor license agreements](#contributor-license-agreements)
+- [Use of generative AI](#use-of-generative-ai)
 - [Design documents](#design-documents)
 - [Contributing a feature](#contributing-a-feature)
 - [Setting up to contribute to Istio](#setting-up-to-contribute-to-istio)
@@ -46,6 +47,20 @@ necessary because you own the copyright to your changes, even after your
 contribution becomes part of this project. This agreement gives the CNCF (and its parent
 the Linux Foundation) permission to use and redistribute your contributions as
 part of the project.
+
+## Use of generative AI
+
+Contributions made with the help of AI tools are welcome, but contributors remain fully
+responsible for them. In short:
+
+- Self-review your work and be able to explain every change before asking for a review.
+- Write issues, PR descriptions, review discussions, and Slack messages yourself; community interactions
+  should remain human-to-human. Do not connect AI tools to Slack to send messages on your behalf.
+- Do not list AI tools as co-authors or add AI commit trailers (such as `Co-authored-by:`
+  or `Assisted-by:`). Disclose substantial AI use in the PR description instead.
+
+See the full [AI Policy](https://github.com/istio/istio/blob/master/AI-POLICY.md), which applies
+to all `istio/*` repositories, including this one.
 
 ## Design documents
 
