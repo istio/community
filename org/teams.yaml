@@ -11,7 +11,6 @@ teams:
   Maintainers:
     description: Maintainers of the Istio project.
     members:
-      - andream12345
       - Andygol
       - Arhell
       - blancobrenden
@@ -20,7 +19,6 @@ teams:
       - craigbox
       - dgn
       - dhawton
-      - didier-grelin
       - ericdbishop
       - ericvn
       - fjglira
@@ -30,20 +28,16 @@ teams:
       - hzxuzhonghu
       - iandvt
       - ilrudie
-      - irisdingbj
       - jacob-delgado
       - jaellio
       - jgreeer
-      - jjtischer
       - josunect
-      - justinpettit
       - jwendell
       - kebe7jun
       - keithmattix
       - kfaseela
       - krinkinmu
       - kyessenov
-      - lei-tang
       - linsun
       - louiscryan
       - mkralik3
@@ -61,7 +55,6 @@ teams:
       - therealmitchconnors
       - wilsonwu
       - windsonsea
-      - Xunzhuo
       - yannuil
       - zirain
     repos:
@@ -78,7 +71,6 @@ teams:
           - ericvn
           - fjglira
           - josunect
-          - justinpettit
           - kebe7jun
           - keithmattix
           - kfaseela
@@ -86,7 +78,6 @@ teams:
           - my-git9
           - wilsonwu
           - windsonsea
-          - Xunzhuo
           - zirain
         teams:
           WG - Docs  Maintainers/English:
@@ -96,7 +87,6 @@ teams:
               - dhawton
               - ericvn
               - fjglira
-              - justinpettit
               - keithmattix
               - kfaseela
               - louiscryan
@@ -111,7 +101,6 @@ teams:
               - my-git9
               - wilsonwu
               - windsonsea
-              - Xunzhuo
               - zirain
           WG - Docs Maintainers/Infra:
             description: Maintainers of the doc build & site infrastructure
@@ -183,27 +172,21 @@ teams:
           - keithmattix
           - krinkinmu
           - kyessenov
-          - lei-tang
           - zirain
       WG - Product Security Maintainers:
         description: Maintainers for the Product Security working group.
         members:
-          - andream12345
           - blancobrenden
           - calikonur
           - dhawton
-          - didier-grelin
           - ericdbishop
           - fjglira
           - howardjohn
           - iandvt
           - jaellio
-          - jjtischer
-          - justinpettit
           - jwendell
           - keithmattix
           - krinkinmu
-          - lei-tang
           - linsun
           - mkralik3
           - nrfox
@@ -219,9 +202,7 @@ teams:
           - dhawton
           - howardjohn
           - hzxuzhonghu
-          - irisdingbj
           - jaellio
-          - lei-tang
           - PetrMc
       WG - Test and Release Maintainers:
         description: Maintainers for the Test and Release working group.
@@ -248,7 +229,6 @@ teams:
           - dgn
           - hanxiaop
           - howardjohn
-          - irisdingbj
           - jacob-delgado
           - linsun
           - PetrMc
@@ -359,7 +339,6 @@ teams:
       - ericvn # T&R
       - howardjohn # Control Plane
       - jaellio # PSWG
-      - lei-tang # Security, E&T
       - ramaraochavali # Control Plane
       - stevenctl # Control Plane
       - therealmitchconnors # UX
