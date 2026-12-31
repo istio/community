@@ -10,6 +10,7 @@ same process and are given the same level of review.
 - [Working groups](#working-groups)
 - [Code of conduct](#code-of-conduct)
 - [Team values](#team-values)
+- [Use of generative AI](#use-of-generative-ai)
 - [Contributor license agreements](#contributor-license-agreements)
 - [Design documents](#design-documents)
 - [Contributing a feature](#contributing-a-feature)
@@ -35,6 +36,25 @@ All members of the Istio community must abide by the [Code of Conduct](CODE-OF-C
 
 We promote and encourage a set of [shared values](VALUES.md) to improve our
 productivity and inter-personal interactions.
+
+## Use of generative AI
+
+AI tools may help contributors understand context, explore ideas, and prepare code or documentation.
+The human contributor remains accountable for everything they submit, regardless of how it was made the contribution.
+Before requesting review, contributors must:
+
+- Review and verify their work, including any AI-generated material, and be able to explain their changes and testing.
+- Write their own issue and PR descriptions, review comments, and replies. AI tools must not replace direct human
+participation or post on a contributor's behalf. Copy-pasting raw LLM prompts or outputs into issues or reviews is not
+a substitute for a clear, verified explanation.
+- Disclose substantial AI-generated content in the PR description, or alongside the contribution when there is no PR.
+- Keep contributions small and focused, and clearly mark incomplete or unreviewed work as `WIP`.
+
+Contributions that lack human verification or meaningful engagement may be returned for clarification or closed without review.
+Assess contributions on their quality and the contributor's demonstrated understanding; do not publicly accuse someone of AI
+use based on writing style.
+
+The project-wide [Istio AI Policy](https://github.com/istio/istio/blob/master/AI-POLICY.md) contains additional guidance. The expectations above define the human-in-the-loop baseline for these contribution guidelines.
 
 ## Contributor license agreements
 
@@ -81,6 +101,9 @@ group's Slack channel.
 about the requirements and use cases that it is trying to address. Include a discussion of the proposed design and technical details of the
 implementation in the issue.
 
+- Before opening a feature PR, wait for maintainers or the relevant working group to triage the issue and agree on the
+problem and proposed direction. Participate in that discussion yourself, and link the issue from the PR.
+
 - If the feature is substantial enough:
 
   - Working group leads will ask for a design document as outlined in the previous section.
@@ -102,12 +125,8 @@ to learn how to write docs for istio.io.
 > Note that we prefer bite-sized PRs instead of giant monster PRs. It's therefore preferable if you
 can introduce large features in smaller reviewable changes that build on top of one another.
 
-If you would like to skip the process of submitting an issue and
-instead would prefer to just submit a pull request with your desired
-code changes then that's fine. But keep in mind that there is no guarantee
-of it being accepted and so it is usually best to get agreement on the
-idea/design before time is spent coding it. However, sometimes seeing the
-exact code change can help focus discussions, so the choice is up to you.
+Small, straightforward fixes, such as typo corrections or narrowly scoped documentation fixes, do not require a separate issue. For features and other non-trivial changes, discuss a triaged issue with maintainers
+before investing in implementation. Maintainers may invite a draft PR to help clarify a design; mark it as `WIP` and link the discussion if possible to give as much as context is possible for the reviewers to understand what is going on behind your changes.
 
 ## Setting up to contribute to Istio
 
@@ -118,7 +137,8 @@ the Istio source base and setting up your [development environment](https://gith
 
 If you're working on an existing issue, simply respond to the issue and express
 interest in working on it. This helps other people know that the issue is
-active, and hopefully prevents duplicated efforts.
+active, and hopefully prevents duplicated efforts. For features and other non-trivial changes, confirm the proposed approach
+with maintainers before opening a PR and link the triaged issue in the PR description. The weekly working group meetings are a good place to discuss and get feedback on your proposed changes and usually is what drives the consensus for moving forward with the implementation.
 
 To submit a proposed change:
 
